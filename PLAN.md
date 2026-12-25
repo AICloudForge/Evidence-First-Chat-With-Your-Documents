@@ -20,7 +20,8 @@ ASK (every question)
 ## How we work
 
 1. **Tutor explains** one step: the idea, why it matters, and what to build.
-2. **You write the code.** The tutor gives hints, not the finished solution, unless you ask for it.
+2. **Tutor gives the code for that step**, with an explanation. You add it to the project yourself.
+   (Phase 0 was set up by the tutor.)
 3. **You run it** and say "review 2.3" (the step number), pasting any output or error.
 4. **Tutor reviews** your change: what is right, what must be fixed, what could be better.
 5. **You fix and commit.** Then the tutor ticks the step and gives the next one.
@@ -28,7 +29,7 @@ ASK (every question)
 At the end of each phase there is a **review gate**: a review of the whole phase and a few questions
 for you to answer in your own words. The next phase starts after the gate passes.
 
-Useful phrases: `next step`, `hint`, `show me the solution`, `explain again`, `review 2.3`.
+Useful phrases: `next step`, `explain again`, `let me try first`, `review 2.3`.
 
 ## Technology choices
 

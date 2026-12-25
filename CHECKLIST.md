@@ -3,16 +3,16 @@
 Details for every step are in [PLAN.md](PLAN.md).
 A step is ticked only after you have run it and it has been reviewed.
 
-**Current step: 0.1**
+**Current step: 0.4** (add your Groq key to `.env`)
 
 ## Phase 0: Project setup
 
-- [ ] 0.1 Commit README and plan files, create a branch
-- [ ] 0.2 Create the `uv` project with `src/` layout
-- [ ] 0.3 Write `.gitignore`
+- [x] 0.1 Commit README and plan files, create a branch
+- [x] 0.2 Create the `uv` project with `src/` layout
+- [x] 0.3 Write `.gitignore`
 - [ ] 0.4 Groq key in `.env`, `.env.example` added
-- [ ] 0.5 `config.py` reads settings
-- [ ] 0.6 First pytest test passes
+- [x] 0.5 `config.py` reads settings
+- [x] 0.6 First pytest test passes
 - [ ] **Gate 0** reviewed, questions answered
 
 ## Phase 1: Talk to an LLM
@@ -115,3 +115,4 @@ A step is ticked only after you have run it and it has been reviewed.
 
 | Date | Step | Result | Notes to remember |
 | --- | --- | --- | --- |
+| 2026-12-25 | 0.1-0.3, 0.5, 0.6 | Done by tutor, 6 tests pass | 0.4 is waiting for the real key |
