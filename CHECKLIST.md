@@ -3,17 +3,17 @@
 Details for every step are in [PLAN.md](PLAN.md).
 A step is ticked only after you have run it and it has been reviewed.
 
-**Current step: 0.4** (add your Groq key to `.env`)
+**Current step: 1.1**
 
 ## Phase 0: Project setup
 
 - [x] 0.1 Commit README and plan files, create a branch
 - [x] 0.2 Create the `uv` project with `src/` layout
 - [x] 0.3 Write `.gitignore`
-- [ ] 0.4 Groq key in `.env`, `.env.example` added
+- [x] 0.4 Groq key in `.env`, `.env.example` added
 - [x] 0.5 `config.py` reads settings
 - [x] 0.6 First pytest test passes
-- [ ] **Gate 0** reviewed, questions answered
+- [x] **Gate 0** reviewed, questions answered
 
 ## Phase 1: Talk to an LLM
 
@@ -116,3 +116,4 @@ A step is ticked only after you have run it and it has been reviewed.
 | Date | Step | Result | Notes to remember |
 | --- | --- | --- | --- |
 | 2026-12-25 | 0.1-0.3, 0.5, 0.6 | Done by tutor, 6 tests pass | 0.4 is waiting for the real key |
+| 2026-12-25 | 0.4, Gate 0 | Passed | Git history keeps leaked keys; `uv.lock` pins exact versions |
