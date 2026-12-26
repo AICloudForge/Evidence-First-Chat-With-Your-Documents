@@ -3,7 +3,7 @@
 Details for every step are in [PLAN.md](PLAN.md).
 A step is ticked only after you have run it and it has been reviewed.
 
-**Current step: 1.1**
+**Current step: 1.4**
 
 ## Phase 0: Project setup
 
@@ -17,9 +17,9 @@ A step is ticked only after you have run it and it has been reviewed.
 
 ## Phase 1: Talk to an LLM
 
-- [ ] 1.1 Learn the basic terms
-- [ ] 1.2 Read the Groq limits and confirm the chat model
-- [ ] 1.3 First Groq call with the `openai` SDK
+- [x] 1.1 Learn the basic terms
+- [x] 1.2 Read the Groq limits and confirm the chat model
+- [x] 1.3 First Groq call with the `openai` SDK
 - [ ] 1.4 Print token usage and try the output settings
 - [ ] 1.5 Handle API errors and rate limits
 - [ ] 1.6 Save answers given without documents
@@ -117,3 +117,4 @@ A step is ticked only after you have run it and it has been reviewed.
 | --- | --- | --- | --- |
 | 2026-12-25 | 0.1-0.3, 0.5, 0.6 | Done by tutor, 6 tests pass | 0.4 is waiting for the real key |
 | 2026-12-25 | 0.4, Gate 0 | Passed | Git history keeps leaked keys; `uv.lock` pins exact versions |
+| 2026-12-26 | 1.1-1.3 | Passed | System message = how to answer; user message = the question |

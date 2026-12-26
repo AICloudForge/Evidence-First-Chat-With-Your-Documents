@@ -6,6 +6,7 @@ readme = "README.md"
 authors = [{ name = "Abhik Nayak" }]
 requires-python = ">=3.12"
 dependencies = [
+    "openai>=3.76.1",
     "pydantic-settings>=2.16.4",
 ]
 
