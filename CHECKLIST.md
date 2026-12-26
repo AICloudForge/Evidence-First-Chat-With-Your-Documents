@@ -3,7 +3,7 @@
 Details for every step are in [PLAN.md](PLAN.md).
 A step is ticked only after you have run it and it has been reviewed.
 
-**Current step: 1.6**
+**Current step: 2.1**
 
 ## Phase 0: Project setup
 
@@ -22,8 +22,8 @@ A step is ticked only after you have run it and it has been reviewed.
 - [x] 1.3 First Groq call with the `openai` SDK
 - [x] 1.4 Print token usage and try the output settings
 - [x] 1.5 Handle API errors and rate limits
-- [ ] 1.6 Save answers given without documents
-- [ ] **Gate 1** reviewed, questions answered
+- [x] 1.6 Save answers given without documents
+- [x] **Gate 1** reviewed, questions answered
 
 ## Phase 2: Document ingestion and text extraction
 
@@ -120,3 +120,4 @@ A step is ticked only after you have run it and it has been reviewed.
 | 2026-12-26 | 1.1-1.3 | Passed | System message = how to answer; user message = the question |
 | 2026-12-26 | 1.4 | Passed | Thinking uses output tokens too; `finish: length` = cut off |
 | 2026-12-26 | 1.5 | Passed | Retry only failures that can fix themselves, and stop after a few tries |
+| 2026-12-26 | 1.6, Gate 1 | Passed | A confident answer can be a hallucination; check it against the source document |
